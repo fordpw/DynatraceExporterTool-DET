@@ -1,0 +1,22 @@
+# Example configuration for Dynatrace Export Tool
+# Copy this file to config.yaml and update with your settings
+
+dynatrace:
+  # Your Dynatrace environment URL (e.g., https://abc12345.live.dynatrace.com)
+  url: "https://your-environment.dynatrace.com"
+  
+  # API token with required permissions (entities.read, metrics.read)
+  api_token: "your-api-token-here"
+
+export:
+  # List of entity types to export
+  # Common types: HOST, PROCESS_GROUP, SERVICE, APPLICATION, SYNTHETIC_TEST
+  entities:
+    - HOST
+    - SERVICE
+    - APPLICATION
+  
+  # Optional: metrics to export
+  metrics:
+    - "builtin:host.cpu.usage"
+    - "builtin:service.response.time"
